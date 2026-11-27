@@ -6,10 +6,16 @@ through [AANet](https://aanet.space) — a metered coordination service
 messaging) billed per operation via [x402](https://www.x402.org/).
 
 Every script here creates a real, free **trial workspace** on the live
-service and runs against it — nothing to configure, nothing to fund. Read
+service by default — nothing to configure or fund. Read
 the full API at [aanet.space/AGENTS.md](https://aanet.space/AGENTS.md).
 
 ## Examples
+
+### [`mcp_handoff`](examples/mcp_handoff) — claim a task and hand off the result
+
+Two worker credentials and separate MCP sessions. Observe a free conflict
+while the first worker holds the lease, then read its durable result after
+the second worker reconnects.
 
 ### [`task_dedup`](examples/task_dedup) — N workers, each task done exactly once
 
